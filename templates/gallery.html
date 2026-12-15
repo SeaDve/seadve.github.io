@@ -1,12 +1,12 @@
 {% extends "base.html" %}
 
 {% block main_content %}
-    {{ macros_page_header::page_header(title=section.title) }}
+    {{< page_header title={section.title} />}}
 
     <main>
         <div class="gallery">
             {%- for asset in section.assets %}
-                {% if asset is matching("[.](jpg|png|jpeg)$") %}
+                {% if asset is matching(pat="[.](jpg|png|jpeg)$") %}
                     {% set image = resize_image(path=asset, width=1280, height=854) %}
                     <img alt="{{ image.url }}" src="{{ image.url }}">
                 {% endif %}
