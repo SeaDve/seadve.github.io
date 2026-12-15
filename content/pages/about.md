@@ -4,9 +4,9 @@ title = "About"
 template = "info-page.html"
 +++
 
-Hi! My name is **Dave Patrick Caberto**, sometimes known as **SeaDve** online. I am currently 20 years old and a student of BS Electronics Engineering in the Philippines.
+Hi! My name is **Dave Patrick Caberto**, sometimes known as **SeaDve** online. I am currently 22 years old and a Philippine-Licensed Electronics Engineer based in the San Francisco Bay Area.
 
-I contribute to various free and open-source software in my free time, as well as work on personal projects.
+I contribute to various free and open-source software in my free time, as well as work on personal projects. I'm also open to new opportunities, so feel free to reach out if you'd like to work together.
 
 ## Experiences and Pursuits
 
